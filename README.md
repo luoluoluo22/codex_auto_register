@@ -75,7 +75,7 @@ python chatgpt_register.py
 运行：
 
 ```bash
-python codex\protocol_keygen.py
+c
 ```
 
 对应示例配置见 `codex/config.example.json`。
